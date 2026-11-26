@@ -1,0 +1,9 @@
+{
+  "name": "heydilab",
+  "displayName": "Heydilab",
+  "version": "0.4.0",
+  "description": "On-brand materials from your company's Heydilab brand book: slides and one-pagers in your brand colors and fonts, rendered to PDF.",
+  "author": {
+    "name": "Heydilab"
+  }
+}

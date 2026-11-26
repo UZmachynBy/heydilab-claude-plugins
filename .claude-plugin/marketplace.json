@@ -1,0 +1,16 @@
+{
+  "name": "heydilab",
+  "owner": {
+    "name": "Heydilab"
+  },
+  "metadata": {
+    "description": "Official Heydilab plugins for Claude."
+  },
+  "plugins": [
+    {
+      "name": "heydilab",
+      "source": "./plugins/heydilab",
+      "description": "On-brand materials from your company's Heydilab brand book: slides and one-pagers in your brand colors and fonts, rendered to PDF."
+    }
+  ]
+}

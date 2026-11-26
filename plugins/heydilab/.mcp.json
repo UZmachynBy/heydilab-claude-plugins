@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "heydilab": {
+      "type": "http",
+      "url": "${HEYDILAB_MCP_URL:-https://heydilab.pl/mcp}",
+      "oauth": {
+        "clientId": "heydilab-claude-code",
+        "callbackPort": 47823
+      }
+    }
+  }
+}
