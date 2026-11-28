@@ -1,14 +1,14 @@
 # Heydilab for Claude
 
 Make on-brand materials in Claude (claude.ai, Claude Desktop, and Claude Code) from your company's Heydilab brand book.
-The plugin connects to the Heydilab MCP server and reads your brand colors and fonts directly, so every deck and
+The plugin connects to the Heydilab MCP server and reads your logos, brand colors and fonts directly, so every deck and
 one-pager matches your real brand settings.
 
 ## Skills
 
 | Skill | What it does |
 | :--- | :--- |
-| `brand-slides` | Builds a 16:9 slide deck or a 1080×1527 portrait one-pager using only your company's brand colors and fonts, and renders a PDF on the Heydilab server |
+| `brand-slides` | Builds a 16:9 slide deck or a 1080×1527 portrait one-pager with your company's logo, brand colors and fonts only, and renders a PDF on the Heydilab server |
 
 ## Setup
 
@@ -57,9 +57,9 @@ Ask Claude, for example:
 - *"Create a vertical one-pager overview for a prospective client: who we are, what we deliver, 3 key numbers, and contact
   details at the bottom."*
 
-Claude reads your brand colors and fonts first, renders the PDF on the Heydilab server, inspects the contact sheet for
-overflow, and returns the PDF file along with a 7-day link. If Heydilab cannot be reached or you have no access to the
-brand book, Claude tells you instead of inventing colors or fonts.
+Claude reads your logos, brand colors and fonts first, renders the PDF on the Heydilab server (the server inserts
+your real logo files), inspects the contact sheet for overflow, and returns the PDF file along with a 7-day link. If Heydilab cannot be reached or you have no access to the
+brand book, Claude tells you instead of inventing colors, fonts or a logo.
 
 ## Disconnecting
 

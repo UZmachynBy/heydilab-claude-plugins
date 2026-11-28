@@ -2,6 +2,22 @@
 
 All notable changes to the Heydilab plugin. Versions follow [Semantic Versioning](https://semver.org/).
 
+## 0.5.0 — 2026-11-27
+
+- Your logo on every page: `brand-slides` reads the logos of your brand book with the new `get_brand_logos` tool and
+  picks the version for the background (color for light, on-dark for dark, mono when neither fits) and the brand's
+  main layout, or the sign alone for small places. The server inserts the real logo file into the PDF; the skill never
+  draws a logo or types the company name instead of it.
+- Format by request: a landscape deck by default, a portrait page for one-pagers, flyers, proposals, schedules and
+  phone formats, in any language; one short question only when the request is truly ambiguous. No title or closing
+  slide unless you ask for one.
+- One consistent layout for all pages, and charts and infographics drawn as inline SVG in your chart colors.
+
+## 0.4.1 — 2026-11-26
+
+- Colors in a group no longer have a rank: the order in a group means nothing, and there is no "main" color. Each
+  color is used by its group and its name.
+
 ## 0.4.0 — 2026-11-26
 
 - Setup instructions for Claude Desktop, claude.ai (Pro / Max and Team / Enterprise) and Claude Code.
